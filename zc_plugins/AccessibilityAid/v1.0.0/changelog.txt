@@ -1,0 +1,20 @@
+Accessibility Aid -- changelog
+==============================
+
+v1.0.0
+------
+First release.
+
+Adds a small accessibility button to every storefront page. Visitors can make
+the text bigger, add line and letter spacing, switch to high contrast or
+grayscale, highlight links, use an easier-to-read font and stop animations.
+Their choices stay in their own browser; nothing is tracked or sent anywhere.
+An aid for visitors: it does not make a store accessible or compliant.
+
+Added
+- Bigger Text, Line Spacing, Letter Spacing, High Contrast, Grayscale,
+  Highlight Links, Readable Font, Stop Animations and Reset All.
+- Settings for the button's corner and color and a link to the store's own
+  accessibility statement.
+- Every word on the button and panel in a language file, ready to translate.
+- One codebase for Zen Cart 1.5.8 through 3.0.0 and PHP 7.4 through 8.5.
