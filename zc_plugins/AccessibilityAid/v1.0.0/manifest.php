@@ -102,7 +102,7 @@ return [
     // Zen Cart Plugins Library ID; zero until the Library assigns one. On v1.5.8 to v2.1
     // it is written only when a store first sees the plugin, so it must be right then.
     'pluginId' => 0,
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $aaidGithubUrl,
     'pluginGroups' => [],
