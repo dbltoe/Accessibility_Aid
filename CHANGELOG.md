@@ -3,7 +3,7 @@
 All notable changes to this project are recorded here. This project follows
 Semantic Versioning (https://semver.org/).
 
-## [1.0.0] — unreleased
+## [1.0.0] — 2026-12-21
 
 First release.
 

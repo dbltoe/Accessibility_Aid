@@ -93,7 +93,7 @@ That means **Enable Accessibility Aid?** is **false**. Set it to **true** and th
 
 ## Support
 
-Source, issues and releases are on GitHub (https://github.com/dbltoe/Accessibility_Aid). It helps to say your Zen Cart version, your template, the browser and device, and what you see.
+Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207582?page=1#post-1348484), which the Forum Thread button in Plugin Manager also opens. It helps to say your Zen Cart version, your template, the browser and device, and what you see.
 
 ## Compatibility
 
@@ -102,7 +102,7 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/Accessibili
 | Zen Cart | v1.5.8 through v3.0.0, one codebase |
 | PHP | 7.4 through 8.5 |
 | Templates | Any template that fires the stock head or footer notifiers |
-| Browsers | Current Chrome and Edge (tested); Firefox and Safari to be tested before release |
+| Browsers | Current Chrome and Edge (tested). Firefox and Safari have not been tested yet |
 | Database | Four rows in `configuration` and one group. No tables of its own. |
 | Assets | One script, served from the plugin directory. No CDN, no external services, no cookies. |
 
